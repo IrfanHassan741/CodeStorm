@@ -1,4 +1,4 @@
-# Hi, I'm Irfan Hassan Arzoo (Muhammad Irfan)
+# Slm, I'm Irfan Hassan Arzoo (Muhammad Irfan)
 
 Aspiring Web Developer and future Software Engineer building clean, responsive web apps with **HTML**, **CSS**, **JavaScript**, and **Bootstrap**.
 
